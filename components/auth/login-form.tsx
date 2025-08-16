@@ -139,7 +139,7 @@ export function LoginForm({ onSuccess, onSwitchToRegister }: LoginFormProps) {
                 Sign up here
               </button>
             </p>
-            <p className="text-gray-500 text-xs mt-2">Admin access: jonaskevin / midas21!</p>
+            <p className="text-gray-500 text-xs mt-2"></p>
           </div>
         </form>
       </CardContent>
